@@ -2,6 +2,8 @@
 
 A responsive, single-page studio website built with HTML, CSS and vanilla JavaScript. No build step or package installation is needed.
 
+The header language switch supports English and Arabic, remembers the visitor’s choice, and switches the layout to RTL for Arabic.
+
 ## Preview
 
 Open `index.html` in a browser. For a local web server, run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
@@ -23,4 +25,6 @@ Upload the project folder contents to any static hosting provider, such as GitHu
 - `index.html` — page structure, copy and SEO metadata
 - `styles.css` — dark-luxury visual system and responsive layouts
 - `script.js` — mobile navigation, reveal animation and current year
-- `assets/vortex-mark.svg` — geometric V mark
+- `assets/vortex-dev-logo.png` — transparent full logo for the hero and other larger placements
+- `assets/vortex-dev-mark.png` — transparent emblem used for the header, footer and favicon
+- `assets/phone.svg` — generic phone icon from the [Lucide icon set](https://github.com/lucide-icons/lucide/blob/main/icons/phone.svg)
