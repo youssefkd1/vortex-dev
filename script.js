@@ -19,8 +19,9 @@ const arabicCopy = {
   'See Landing Page package ':'تفاصيل باقة صفحة الهبوط ', 'See Digital Shop package ':'تفاصيل باقة المتجر الرقمي ', 'See Smart Restaurant package ':'تفاصيل باقة المطعم الذكي ',
   '03 / CONCEPTS & DEMOS':'03 / نماذج تجريبية', 'Made to show':'أفكار تعرض', 'what’s possible.':'ما يمكننا تنفيذه.',
   'These are original concept projects created to explore ideas and demonstrate our approach. They are not client work.':'هذه نماذج أصلية لاستعراض الأفكار وطريقة عملنا، وليست مشاريع منفذة لعملاء.',
-  'WEBSITE CONCEPT':'نموذج موقع', 'STORE CONCEPT':'نموذج متجر', 'QR MENU CONCEPT':'نموذج منيو QR', 'CONCEPT 01 · HOSPITALITY':'نموذج 01 · ضيافة', 'CONCEPT 02 · RETAIL':'نموذج 02 · تجارة', 'CONCEPT 03 · RESTAURANT':'نموذج 03 · مطاعم',
-  'Independent café landing page concept':'نموذج صفحة لمقهى مستقل', 'Minimal home goods store concept':'نموذج متجر أدوات منزلية', 'QR ordering and digital menu concept':'نموذج طلب ومنيو رقمي عبر QR',
+  'CONCEPT DEMO · LANDING PAGE':'نموذج تجريبي · صفحة هبوط', 'CONCEPT DEMO · E-COMMERCE':'نموذج تجريبي · متجر إلكتروني', 'CONCEPT DEMO · QR RESTAURANT':'نموذج تجريبي · مطعم QR', 'Open live demo ':'افتح النسخة التجريبية ', 'Hover to preview':'مرّر المؤشر للمعاينة',
+  'Arabic-first café landing page demo':'نموذج صفحة مقهى عربي أولاً', 'Arabic-first ecommerce shop demo':'نموذج متجر إلكتروني عربي أولاً', 'Smart QR menu and table ordering demo':'نموذج منيو QR وطلب للطاولات',
+  'Find your':'خد وقتك', 'slow moment.':'على رواق.', 'A little story':'حكاية صغيرة', 'in every cup.':'في كل فنجان.', 'EXPLORE THE MENU ↗':'شوف المنيو ↗', 'SHOP NEW ARRIVALS ↗':'تسوق الجديد ↗', 'ORDER FROM YOUR TABLE +':'اطلب من طاولتك +', 'أكل بيجمعنا':'Good food, shared',
   '04 / PRICING':'04 / الأسعار', 'A good fit for':'الباقة المناسبة', 'your next step.':'لخطوتك القادمة.',
   'We’ll talk through what you need and recommend a package that fits. Every project starts with a real conversation.':'نناقش احتياجاتك ونقترح الباقة الأنسب. كل مشروع يبدأ بحوار واضح.',
   '01 / FOR YOUR FIRST IMPRESSION':'01 / لحضورك الأول', 'Landing Page':'صفحة هبوط', 'One-time project · 3–5 days':'تنفيذ لمرة واحدة · 3–5 أيام', 'Premium, polished design':'تصميم احترافي أنيق', 'Responsive on mobile':'متوافق مع الهواتف', 'Direct WhatsApp buttons':'أزرار واتساب مباشرة', 'Fast loading performance':'سرعة تحميل عالية', 'Choose Landing Page ':'اختر صفحة الهبوط ',
@@ -184,6 +185,24 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 } else {
   revealItems.forEach((item) => item.classList.add('is-visible'));
 }
+
+document.querySelectorAll('.project-preview').forEach((preview) => {
+  preview.playbackRate = 2;
+  const startPreview = () => {
+    const playback = preview.play();
+    if (playback && typeof playback.catch === 'function') playback.catch(() => {});
+  };
+  const stopPreview = () => {
+    preview.pause();
+    preview.currentTime = 0;
+  };
+  preview.closest('.project-video-visual').addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'touch') startPreview();
+  });
+  preview.closest('.project-video-visual').addEventListener('pointerleave', stopPreview);
+  preview.addEventListener('focus', startPreview);
+  preview.addEventListener('blur', stopPreview);
+});
 
 const chatPanel = document.querySelector('#chat-panel');
 const chatLauncher = document.querySelector('.chat-launcher');

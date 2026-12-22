@@ -14,9 +14,8 @@ Upload the project folder contents to any static hosting provider, such as GitHu
 
 ## Before launch
 
-- Replace the pricing note with the confirmed EGP package amounts. The prior conversation preview provided to this project did not include the figures, so the page asks visitors to request the current package sheet rather than displaying guessed amounts.
 - Add a canonical URL and social preview image once the production domain is known.
-- The portfolio items are clearly labeled as concepts and demos, not client projects.
+- The portfolio cards use the supplied videos as their visual previews and link to the live concept demos: [Hekaya Café](https://hekaya-cafe.vercel.app/), [No’ta Shop](https://nota-shop.vercel.app/) and [Sofra QR](https://sofra-x.vercel.app/). They are clearly labeled as concepts, not client projects.
 - The chat assistant answers common questions from the package and FAQ details stored in `script.js`. It runs in the browser and does not connect to an AI service; visitors can continue to WhatsApp for a person.
 - Pricing shown on the page: Landing Page EGP 2,500–4,000; Digital Shop EGP 5,000–7,500; Smart Restaurant EGP 8,000 setup plus EGP 500/month.
 
@@ -24,7 +23,8 @@ Upload the project folder contents to any static hosting provider, such as GitHu
 
 - `index.html` — page structure, copy and SEO metadata
 - `styles.css` — dark-luxury visual system and responsive layouts
-- `script.js` — mobile navigation, reveal animation and current year
+- `script.js` — mobile navigation, reveal animation, language switching and current year
 - `assets/vortex-dev-logo.png` — transparent full logo for the hero and other larger placements
 - `assets/vortex-dev-mark.png` — transparent emblem used for the header, footer and favicon
 - `assets/phone.svg` — generic phone icon from the [Lucide icon set](https://github.com/lucide-icons/lucide/blob/main/icons/phone.svg)
+- `assets/demo-videos/` — supplied Hekaya Café, No’ta Shop and Sofra QR MP4 previews
